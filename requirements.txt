@@ -1,0 +1,24 @@
+# webeyes requirements
+# Install: pip install -r requirements.txt
+
+# Core HTTP & parsing
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# YouTube
+yt-dlp>=2024.1.0
+youtube-transcript-api>=0.6.0
+
+# Reddit (public JSON API — no PRAW auth needed, but PRAW is included for optional OAuth)
+praw>=7.7.0
+
+# Browser cookies (for login-gated content)
+browser-cookie3>=0.19.1
+
+# Terminal UI
+rich>=13.0.0
+click>=8.1.0
+
+# Optional: user-agent rotation
+fake-useragent>=1.4.0
